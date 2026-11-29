@@ -1,5 +1,6 @@
 import { ArrowRight, HeartPulse } from 'lucide-react';
 import { useState } from 'react';
+import heroBioheartImg from '../assets/images/hero_bioheart_anatomy_1795964408359.jpg';
 
 interface HeroSectionProps {
   onStartLearning: () => void;
@@ -90,7 +91,7 @@ export default function HeroSection({ onStartLearning, onGoToMaterials }: HeroSe
               <div className="relative flex-1 min-h-[260px] bg-white">
                 {!imgFailed ? (
                   <img
-                    src="/src/assets/images/hero_bioheart_anatomy_1795964408359.jpg"
+                    src={heroBioheartImg}
                     alt="Ilustrasi ilmiah anatomi jantung manusia menunjukkan pembuluh darah kaya oksigen berwarna merah dan pembuluh darah kaya karbon dioksida berwarna biru"
                     referrerPolicy="no-referrer"
                     onError={() => setImgFailed(true)}

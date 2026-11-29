@@ -26,13 +26,14 @@ import { useEffect, useRef, useState } from 'react';
 import { HEART_HOTSPOTS, type HeartHotspot } from '../data/heartData';
 import type { ModelViewerElement } from '../types/model-viewer';
 import AnatomyInfoPanel from './AnatomyInfoPanel';
+import heroBioheartPoster from '../assets/images/hero_bioheart_anatomy_1795964408359.jpg';
 
 interface HeartViewerSectionProps {
   selectedHotspotId: string;
   onSelectHotspot: (id: string) => void;
 }
 
-const DEFAULT_MODEL_SRC = '/model_biologi.glb';
+const DEFAULT_MODEL_SRC = `${import.meta.env.BASE_URL}model_biologi.glb`;
 const DEFAULT_CAMERA_ORBIT = '0deg 82deg 78%';
 const DEFAULT_CAMERA_TARGET = '-0.01m 0.13m 0.03m';
 const DEFAULT_FOV = '32deg';
@@ -790,7 +791,7 @@ export default function HeartViewerSection({
                   <model-viewer
                     ref={modelViewerRef}
                     src={modelSrc}
-                    poster="/src/assets/images/hero_bioheart_anatomy_1795964408359.jpg"
+                    poster={heroBioheartPoster}
                     alt="Model 3D interaktif anatomi jantung manusia"
                     ar
                     ar-modes="webxr scene-viewer quick-look"
