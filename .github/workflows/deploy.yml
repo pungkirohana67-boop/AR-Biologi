@@ -35,6 +35,8 @@ jobs:
           fi
 
       - name: Build application
+        env:
+          VITE_BASE_PATH: /AR-Biologi/
         run: npm run build
 
       - name: Configure GitHub Pages
