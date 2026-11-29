@@ -1,0 +1,6 @@
+{
+  "name": "BioHeart AR: Sistem Peredaran Darah Manusia",
+  "description": "Media pembelajaran Augmented Reality berbasis web untuk memahami anatomi jantung manusia, peredaran darah kecil dan besar, serta kuis interaktif Biologi SMA Kelas XI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
